@@ -39,7 +39,7 @@ For custom setup, you can edit:
 
 1. Clone the repository:
     ````bash
-    git clone https://github.com/mghifariyusuf/parking-lot-ruby.git
+    git clone git@github.com:mghifariyusuf/parking-lot-ruby.git
     cd parking-lot-ruby
     ````
 
